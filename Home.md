@@ -23,9 +23,9 @@ The project can be used by Evaluators to evaluate the participating teams in eve
 - Amazon Web Services to deploy web api
 
 ## Important Links:
-Web API code: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/Evaluators-API-master/API)
+Web API code: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/WebAPI/API)
 Web portal: [Link]()
-iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/ProjectEvaluation)
+iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/iOSApplication)
 Android App: [Link]()
 Postman Repo: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/blob/master/Advanced%20MAD_FinalProject.postman_collection.json)
 
