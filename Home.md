@@ -28,4 +28,12 @@ The project can be used by Evaluators to evaluate the participating teams in eve
 The evaluator will use the mobile app to login (using QR code), select a team (using QR code), submit evaluations, view score board, and view submitted evaluations. 
 The Admin will use the web application to design the survey questions, manage evaluators and teams, and review the submitted evaluations.
 
+## Features of the Mobile Application
+
+## Features of the Web Portal
+
+## Features of the Web API
+
+## DB Schema</br>
+
 
