@@ -42,6 +42,11 @@ The Admin will use the web application to design the survey questions, manage ev
 ## Features of the Web Portal:
 
 ## Features of the Web API:
+- Login Api (/login): It is used to login the evaluator. It verifies the jwt token send in the authorization header of request. In response, it will send userid if verification is successful. 
+- Teams Api (/teams): It is used to get complete list of teams. It also verifies the jwt token send in the authorization header of request. 
+- Questions Api (/questions): It is used to get complete list of survey questions.
+- Submit Score Api (/score): It is used to submit the evaluation score. It takes teamid, evaluatorid and scores as input parameters.
+- All Scores Api (/allscores): It is used to get complete list of teams along with their scores. Teams are returned in descending order of their average scores.
 
 ## DB Schema:
 
