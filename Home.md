@@ -8,7 +8,6 @@ Android Mobile App:
 
 Web Application: 
 
-
 ## App Description:
 The project can be used by Evaluators to evaluate the participating teams in events like poster presentation. The evaluation can be managed by Admin to perform functions like design survey questions, review final scores.
 
@@ -23,6 +22,12 @@ The project can be used by Evaluators to evaluate the participating teams in eve
 
 - Amazon Web Services to deploy web api
 
+## Important Links:
+Web API code: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/Evaluators-API-master/API)
+Web portal: [Link]()
+iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/ProjectEvaluation)
+Android App: [Link]()
+Postman Repo: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/blob/master/Advanced%20MAD_FinalProject.postman_collection.json)
 
 ## App functionalities:
 The evaluator will use the mobile app to login (using QR code), select a team (using QR code), submit evaluations, view score board, and view submitted evaluations. 
