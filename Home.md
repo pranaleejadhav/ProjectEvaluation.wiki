@@ -13,15 +13,15 @@ Web Application:
 The project can be used by Evaluators to evaluate the participating teams in events like poster presentation. The evaluation can be managed by Admin to perform functions like design survey questions, review final scores.
 
 ## Technologies used:
-Nodejs for Web Application and backend</br>
+- Nodejs for Web Application and backend</br>
 
-iOS Application: Swift v4.2</br>
+- iOS Application: Swift v4.2</br>
 
-Android</br>
+- Android</br>
 
-MongoDB</br>
+- MongoDB</br>
 
-Amazon Web Services to deploy web api
+- Amazon Web Services to deploy web api
 
 
 ## App functionalities:
