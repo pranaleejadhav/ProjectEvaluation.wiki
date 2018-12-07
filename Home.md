@@ -13,13 +13,13 @@ Web Application:
 The project can be used by Evaluators to evaluate the participating teams in events like poster presentation. The evaluation can be managed by Admin to perform functions like design survey questions, review final scores.
 
 ## Technologies used:
-- Nodejs for Web Application and backend</br>
+- Nodejs for Web Application and backend
 
-- iOS Application: Swift v4.2</br>
+- iOS Application: Swift v4.2
 
-- Android</br>
+- Android
 
-- MongoDB</br>
+- MongoDB
 
 - Amazon Web Services to deploy web api
 
@@ -29,6 +29,13 @@ The evaluator will use the mobile app to login (using QR code), select a team (u
 The Admin will use the web application to design the survey questions, manage evaluators and teams, and review the submitted evaluations.
 
 ## Features of the Mobile Application:
+- Scan QR Code to sign in an Evaluator.
+- After login, the evaluator will see a two list of teams: Evaluated and Non-Evaluated.
+- To score a team, the evaluator has to select the corresponding team name from the list. He/ She can also select the team by scanning QR code of the team.
+- To score a team, the evaluator has to answer all the questions. 
+- The evaluator can also rescore a team. In this case, the latest evaluation will be considered.
+- In the Score Board page, the evaluator can see list of teams sorted in descending order based on their average  score.
+- To sign out from the app, the evaluator can simply click on logout button.
 
 ### Mobile App Screenshots:
 
