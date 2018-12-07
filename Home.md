@@ -12,7 +12,7 @@ Web Application:
 ## App Description:
 The project can be used by Evaluators to evaluate the participating teams in events like poster presentation. The evaluation can be managed by Admin to perform functions like design survey questions, review final scores.
 
-## Technology:
+## Technologies used:
 Nodejs for Web Application and backend</br>
 
 iOS Application: Swift v4.2</br>
