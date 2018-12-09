@@ -2,7 +2,7 @@
 
 
 ## Screencast:
-iOS Mobile App: [Link]()
+iOS Mobile App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/blob/master/iOSApp_Screencast.MP4?raw=true)
 
 Android Mobile App: 
 
@@ -46,8 +46,6 @@ The Admin will use the web application to design the survey questions, manage ev
 - In the Score Board page, the evaluator can see list of teams sorted in descending order based on their average  score.
 - To sign out from the app, the evaluator can simply click on logout button.
 
-### Mobile App Screenshots:
-
 ## Features of the Web Portal:
 
 ## Features of the Web API:
@@ -59,4 +57,10 @@ The Admin will use the web application to design the survey questions, manage ev
 
 ## DB Schema:
 
-
+## iOS Mobile App Screenshots:
+[[images/1.PNG]]
+[[images/2.PNG]]
+[[images/3.PNG]]
+[[images/4.PNG]]
+[[images/5.PNG]]
+[[images/6.PNG]]
