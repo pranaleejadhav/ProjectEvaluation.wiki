@@ -51,7 +51,8 @@ The Admin will use the web application to design the survey questions, manage ev
 - Design the evaluation survey questions.
 - Manage Evaluators
 - Add Evaluators.
-- See list of teams sorted in descending order based on their score
+- See list of teams sorted in descending order based on their score.
+- Review Submitted Evaluations.
 
 
 ## Features of the Web API:
