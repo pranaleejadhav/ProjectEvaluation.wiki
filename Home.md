@@ -71,3 +71,4 @@ The Admin will use the web application to design the survey questions, manage ev
 [[images/4.PNG]]
 [[images/5.PNG]]
 [[images/6.PNG]]
+[[images/Screenshot_20181212-012233.png]]
