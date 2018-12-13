@@ -29,7 +29,7 @@ Web portal: [Link](http://ec2-18-216-57-132.us-east-2.compute.amazonaws.com:3000
 
 iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/iOSApplication)
 
-Android App: [Link]()
+Android App: [Link](https://github.com/gauthambekal93/AMAD_PosterProjectEvaluationAppV2)
 
 Postman Repo: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/blob/master/Advanced%20MAD_FinalProject.postman_collection.json)
 
@@ -72,3 +72,4 @@ The Admin will use the web application to design the survey questions, manage ev
 [[images/5.PNG]]
 [[images/6.PNG]]
 [[images/Screenshot_20181212-012233.png]]
+
