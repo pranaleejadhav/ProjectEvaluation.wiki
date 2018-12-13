@@ -2,7 +2,7 @@
 
 
 ## Screencast:
-iOS Mobile App: [Link]()
+iOS Mobile App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/blob/master/iOSApp_Screencast.MP4?raw=true)
 
 Android Mobile App: 
 
@@ -25,7 +25,7 @@ The project can be used by Evaluators to evaluate the participating teams in eve
 ## Important Links:
 Web API code: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/WebAPI/API)
 
-Web portal: [Link]()
+Web portal: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/Admin%20Website)
 
 iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/iOSApplication)
 
@@ -46,9 +46,14 @@ The Admin will use the web application to design the survey questions, manage ev
 - In the Score Board page, the evaluator can see list of teams sorted in descending order based on their average  score.
 - To sign out from the app, the evaluator can simply click on logout button.
 
-### Mobile App Screenshots:
-
 ## Features of the Web Portal:
+
+- Design the evaluation survey questions.
+- Manage Evaluators
+- Add Evaluators.
+- See list of teams sorted in descending order based on their score.
+- Review Submitted Evaluations.
+
 
 ## Features of the Web API:
 - Login Api (/login): It is used to login the evaluator. It verifies the jwt token send in the authorization header of request. In response, it will send userid if verification is successful. 
@@ -59,4 +64,11 @@ The Admin will use the web application to design the survey questions, manage ev
 
 ## DB Schema:
 
-
+## iOS Mobile App Screenshots:
+[[images/1.PNG]]
+[[images/2.PNG]]
+[[images/3.PNG]]
+[[images/4.PNG]]
+[[images/5.PNG]]
+[[images/6.PNG]]
+[[images/Screenshot_20181212-012233.png]]
