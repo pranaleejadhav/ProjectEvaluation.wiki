@@ -25,7 +25,7 @@ The project can be used by Evaluators to evaluate the participating teams in eve
 ## Important Links:
 Web API code: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/WebAPI/API)
 
-Web portal: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/Admin%20Website)
+Web portal: [Link](http://ec2-18-216-57-132.us-east-2.compute.amazonaws.com:3000/admin)
 
 iOS App: [Link](https://github.com/pranaleejadhav/ProjectEvaluation/tree/master/iOSApplication)
 
